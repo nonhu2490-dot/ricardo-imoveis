@@ -1,0 +1,6 @@
+{
+  "name": "Ricardo Kretli | Imóveis de Alto Padrão",
+  "description": "Imóveis de Alto Padrão Frente Mar em Vila Velha/ES. Gestão exclusiva na venda de imóveis com Ricardo Kretli (CRECI-ES 14.038).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
